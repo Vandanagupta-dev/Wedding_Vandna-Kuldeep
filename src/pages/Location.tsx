@@ -170,7 +170,7 @@ export const Location: React.FC = () => {
 
               <div className="p-3.5 rounded-2xl bg-ivory/60 dark:bg-[#18040a] border border-gold-champagne/20 mb-5 text-xs text-royal-maroon-dark/80 dark:text-ivory/80 space-y-1.5">
                 <p className="font-serif font-bold text-royal-maroon dark:text-gold-champagne text-[11px] uppercase tracking-wider">
-                  Ceremonies at Bardaha Bazar:
+                  Ceremonies at Shiv Marriage Hall, Fazilnagar:
                 </p>
                 {haldiMehandi.ceremonies.map((c, i) => (
                   <div key={i} className="flex items-center justify-between p-1.5 rounded-lg bg-white/60 dark:bg-[#250813] border border-gold-champagne/20">

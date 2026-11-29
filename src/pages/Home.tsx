@@ -384,7 +384,7 @@ export const Home: React.FC = () => {
               </div>
             </div>
 
-            {/* 2nd Venue: Haldi & Mehandi Venue - Bardaha Bazar */}
+            {/* 2nd Venue: Haldi & Mehandi Venue - Shiv Marriage Hall */}
             <div className="p-6 rounded-3xl bg-white dark:bg-[#1e0711] border-2 border-gold-champagne/40 shadow-royal flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between mb-3">
@@ -396,10 +396,10 @@ export const Home: React.FC = () => {
                   </span>
                 </div>
                 <h3 className="font-serif text-xl font-bold text-royal-maroon dark:text-gold-light mb-1">
-                  Bardaha Bazar
+                  Shiv Marriage Hall
                 </h3>
                 <p className="text-xs text-gold-dark dark:text-gold-champagne font-semibold font-serif mb-2">
-                  Bardaha Bazar, Kushinagar
+                  Fazilnagar, Kushinagar
                 </p>
                 <div className="space-y-1 text-xs text-royal-maroon-dark/70 dark:text-ivory/70 font-serif mb-4">
                   <p>🌼 <strong>Haldi:</strong> 7 Mar 2027 • 10:00 AM</p>
