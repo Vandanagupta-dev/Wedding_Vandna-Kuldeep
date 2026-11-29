@@ -107,8 +107,8 @@ export const Home: React.FC = () => {
             </div>
             <span className="hidden sm:inline text-gold-champagne">•</span>
             <div className="flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-gold-champagne" />
-              <span>{text(weddingConfig.venue.city)}</span>
+              <MapPin className="w-4 h-4 text-gold-champagne shrink-0" />
+              <span className="font-semibold text-gold-light tracking-wide">{text(weddingConfig.venue.city)}</span>
             </div>
           </motion.div>
 

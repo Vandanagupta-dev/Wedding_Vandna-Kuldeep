@@ -35,7 +35,7 @@ export const Footer: React.FC = () => {
           </p>
 
           <h2 className="font-script text-4xl sm:text-5xl md:text-6xl text-gold-champagne mb-1">
-            Kuldeep &amp; Vandana
+            Vandana &amp; Kuldeep
           </h2>
 
           <p className="font-serif text-sm text-ivory/80 tracking-wide mt-1">

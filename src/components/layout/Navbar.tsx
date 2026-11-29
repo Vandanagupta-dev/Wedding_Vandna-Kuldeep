@@ -62,7 +62,7 @@ export const Navbar: React.FC = () => {
                   : 'border-gold-light text-gold-light bg-royal-maroon/40'
               }`}
             >
-              <span className="font-serif font-bold text-xs tracking-wider">K&amp;V</span>
+              <span className="font-serif font-bold text-xs tracking-wider">V&amp;K</span>
             </div>
             <div className="flex flex-col">
               <span
@@ -72,7 +72,7 @@ export const Navbar: React.FC = () => {
                     : 'text-ivory group-hover:text-gold-light'
                 }`}
               >
-                {weddingConfig.couple.groom.nickname} &amp; {weddingConfig.couple.bride.nickname}
+                {weddingConfig.couple.bride.nickname} &amp; {weddingConfig.couple.groom.nickname}
               </span>
               <span
                 className={`text-[10px] tracking-widest uppercase font-serif ${
