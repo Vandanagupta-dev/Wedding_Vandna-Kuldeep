@@ -27,8 +27,8 @@ export const weddingConfig = {
     },
     invitationUrl: "https://kuldeep-weds-vandana.vercel.app",
     googleDriveAlbumUrl: "https://drive.google.com/drive/folders/13O0uqQGrukB16YHMznczT9_Ms0uQDuK7",
-    contactNumber: "+91 98765 43210",
-    contactEmail: "kuldeep.vandana.wedding@gmail.com",
+    contactNumber: "+91 72330 32902",
+    contactEmail: "",
     audioTrack: "/mangal-rang.mp3",
     audioTitle: "Mangal Rang - Ramayana",
   },
@@ -139,16 +139,16 @@ export const weddingConfig = {
         hi: "विवाह स्थल",
       },
       name: {
-        en: "Fazilnagar",
-        hi: "फाजिलनगर",
+        en: "Shiv Marriage Hall",
+        hi: "शिव मैरिज हॉल",
       },
       city: {
         en: "Fazilnagar, Kushinagar, Uttar Pradesh",
         hi: "फाजिलनगर, कुशीनगर, उत्तर प्रदेश",
       },
       address: {
-        en: "Fazilnagar, Kushinagar, Uttar Pradesh, India",
-        hi: "फाजिलनगर, कुशीनगर, उत्तर प्रदेश, भारत",
+        en: "Shiv Marriage Hall, Fazilnagar, Kushinagar, Uttar Pradesh, India",
+        hi: "शिव मैरिज हॉल, फाजिलनगर, कुशीनगर, उत्तर प्रदेश, भारत",
       },
       date: {
         en: "Tuesday, 9th March 2027",
@@ -215,20 +215,20 @@ export const weddingConfig = {
   // Main single venue accessor for compatibility
   venue: {
     name: {
-      en: "Fazilnagar",
-      hi: "फाजिलनगर",
+      en: "Shiv Marriage Hall",
+      hi: "शिव मैरिज हॉल",
     },
     sublocation: {
-      en: "Kushinagar, Uttar Pradesh",
-      hi: "कुशीनगर, उत्तर प्रदेश",
+      en: "Fazilnagar, Kushinagar, Uttar Pradesh",
+      hi: "फाजिलनगर, कुशीनगर, उत्तर प्रदेश",
     },
     city: {
       en: "Fazilnagar, Kushinagar",
       hi: "फाजिलनगर, कुशीनगर",
     },
     address: {
-      en: "Fazilnagar, Kushinagar, Uttar Pradesh",
-      hi: "फाजिलनगर, कुशीनगर, उत्तर प्रदेश",
+      en: "Shiv Marriage Hall, Fazilnagar, Kushinagar, Uttar Pradesh",
+      hi: "शिव मैरिज हॉल, फाजिलनगर, कुशीनगर, उत्तर प्रदेश",
     },
     mapEmbedUrl: "https://maps.google.com/maps?q=Fazilnagar%2C%20Kushinagar%2C%20Uttar%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed",
     mapDirectionsUrl: "https://maps.app.goo.gl/azUQ76UcAwgAsJ5J6",
@@ -461,16 +461,16 @@ export const weddingConfig = {
         hi: "सायं ७:०० बजे",
       },
       venue: {
-        en: "Fazilnagar",
-        hi: "फाजिलनगर",
+        en: "Shiv Marriage Hall, Fazilnagar",
+        hi: "शिव मैरिज हॉल, फाजिलनगर",
       },
       address: {
-        en: "Fazilnagar, Kushinagar, Uttar Pradesh",
-        hi: "फाजिलनगर, कुशीनगर, उत्तर प्रदेश",
+        en: "Shiv Marriage Hall, Fazilnagar, Kushinagar, Uttar Pradesh",
+        hi: "शिव मैरिज हॉल, फाजिलनगर, कुशीनगर, उत्तर प्रदेश",
       },
       description: {
-        en: "Grand welcome of Baraat at Fazilnagar, followed by Dwar Puja, Jayamala, Bhoj, and sacred Vedic Vivah rituals around the holy fire.",
-        hi: "फाजिलनगर में भव्य बारात अगवानी, द्वार पूजा, जयमाला, प्रीतिभोज एवं पवित्र अग्नि के समक्ष सात फेरे लेकर वैवाहिक संस्कार संपन्न होगा।",
+        en: "Grand welcome of Baraat at Shiv Marriage Hall, Fazilnagar, followed by Dwar Puja, Jayamala, Bhoj, and sacred Vedic Vivah rituals around the holy fire.",
+        hi: "शिव मैरिज हॉल, फाजिलनगर में भव्य बारात अगवानी, द्वार पूजा, जयमाला, प्रीतिभोज एवं पवित्र अग्नि के समक्ष सात फेरे लेकर वैवाहिक संस्कार संपन्न होगा।",
       },
       dressCode: {
         en: "Traditional Attire",

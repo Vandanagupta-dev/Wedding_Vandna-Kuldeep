@@ -5,6 +5,7 @@ import { weddingConfig } from '../config/weddingConfig';
 import { useLanguage } from '../context/LanguageContext';
 import { CountdownTimer } from '../components/home/CountdownTimer';
 import { GaneshaMotif, MandalaDivider, FloralCorner } from '../components/common/Motifs';
+import { AnimatedGanesha } from '../components/common/AnimatedGanesha';
 import { motion } from 'framer-motion';
 
 export const Home: React.FC = () => {
@@ -41,18 +42,12 @@ export const Home: React.FC = () => {
 
         {/* Hero Content */}
         <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center">
-          {/* Ganesha Invocation */}
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="flex flex-col items-center"
-          >
-            <GaneshaMotif className="w-16 h-16 sm:w-20 sm:h-20 text-gold-champagne mb-2 filter drop-shadow-md" />
-            <p className="font-hindi text-gold-light text-sm sm:text-base tracking-widest font-medium">
-              {text(weddingConfig.invitationWording.blessingHeader)}
-            </p>
-          </motion.div>
+          {/* Ganesha Invocation with Divine Animation */}
+          <AnimatedGanesha
+            size={115}
+            mantraText="॥ श्री गणेशाय नमः ॥"
+            className="mb-2"
+          />
 
           {/* Subtitle / SAVE THE DATE */}
           <motion.div
@@ -244,14 +239,19 @@ export const Home: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {weddingConfig.events.map((event) => (
+            {weddingConfig.events.map((event, index) => (
               <div
                 key={event.id}
                 className="bg-white dark:bg-[#1e0711] rounded-2xl p-6 border border-gold-champagne/30 shadow-royal hover:shadow-xl transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between text-xs font-serif text-gold-dark dark:text-gold-champagne font-bold mb-3">
-                    <span className="text-2xl">{event.emoji}</span>
+                    <div className="flex items-center gap-2">
+                      <span className="w-5 h-5 rounded-full bg-gold-champagne/20 text-gold-dark dark:text-gold-light text-[11px] font-bold flex items-center justify-center border border-gold-champagne/40">
+                        {index + 1}
+                      </span>
+                      <span className="text-2xl">{event.emoji}</span>
+                    </div>
                     <span className="px-3 py-1 rounded-full bg-gold-champagne/15 text-gold-dark dark:text-gold-light font-serif text-xs">
                       {text(event.displayDate)}
                     </span>
@@ -267,8 +267,10 @@ export const Home: React.FC = () => {
                       <span>{text(event.time)}</span>
                     </p>
                     <p className="flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-gold-champagne" />
-                      <span>{text(event.venue)}</span>
+                      <MapPin className="w-3.5 h-3.5 text-gold-champagne shrink-0" />
+                      <span className={event.id === 'wedding' ? 'font-extrabold text-royal-maroon dark:text-gold-light tracking-wide' : ''}>
+                        {text(event.venue)}
+                      </span>
                     </p>
                     <p className="flex items-center gap-1.5">
                       <span className="font-semibold text-gold-dark dark:text-gold-champagne">Dress code:</span>

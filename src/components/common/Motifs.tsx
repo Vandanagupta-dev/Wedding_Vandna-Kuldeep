@@ -6,29 +6,110 @@ interface MotifProps {
   color?: string;
 }
 
-export const GaneshaMotif: React.FC<MotifProps> = ({ className = 'w-16 h-16 text-gold-champagne', size, color }) => (
+export const GaneshaMotif: React.FC<MotifProps> = ({ className = 'w-20 h-20 text-gold-champagne', size, color }) => (
   <svg
-    viewBox="0 0 100 100"
+    viewBox="0 0 120 120"
     fill="currentColor"
     className={className}
     style={{ width: size, height: size, color }}
-    aria-label="Lord Ganesha Motif"
+    aria-label="Bhagwan Shri Ganesh"
   >
-    {/* Stylized Lord Ganesha Icon */}
-    <path d="M50 8 C40 8 32 14 30 24 C28 32 32 38 34 42 C30 44 26 48 24 54 C21 62 24 72 32 78 C38 82 46 84 50 84 C54 84 62 82 68 78 C76 72 79 62 76 54 C74 48 70 44 66 42 C68 38 72 32 70 24 C68 14 60 8 50 8 Z" fill="none" stroke="currentColor" strokeWidth="2.5" />
-    {/* Tilak */}
-    <path d="M47 16 C47 22 50 26 50 26 C50 26 53 22 53 16 Z" fill="currentColor" />
-    <circle cx="50" cy="30" r="2.5" fill="currentColor" />
-    {/* Ears */}
-    <path d="M30 26 C22 28 16 36 18 46 C20 54 26 58 32 58" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-    <path d="M70 26 C78 28 84 36 82 46 C80 54 74 58 68 58" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-    {/* Trunk */}
-    <path d="M48 38 C48 50 44 58 45 68 C46 76 52 78 56 76 C60 74 61 68 57 66 C53 64 50 67 52 70" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
-    {/* Modak */}
-    <path d="M68 64 C72 64 75 67 75 70 C75 73 72 76 68 76 C64 76 61 73 61 70 C61 67 64 64 68 64 Z" fill="currentColor" opacity="0.9" />
-    {/* Auspicious crown tusk dots */}
-    <circle cx="42" cy="48" r="1.5" fill="currentColor" />
-    <circle cx="58" cy="48" r="1.5" fill="currentColor" />
+    <defs>
+      <linearGradient id="ganesh-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#FFF9E6" />
+        <stop offset="40%" stopColor="#E5C158" />
+        <stop offset="100%" stopColor="#B08848" />
+      </linearGradient>
+      <radialGradient id="halo-glow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stopColor="#FFD700" stopOpacity="0.4" />
+        <stop offset="100%" stopColor="#B08848" stopOpacity="0" />
+      </radialGradient>
+    </defs>
+
+    {/* Radiant Divine Halo behind Ganesha */}
+    <circle cx="60" cy="58" r="48" fill="url(#halo-glow)" />
+    <circle cx="60" cy="58" r="42" fill="none" stroke="url(#ganesh-gold)" strokeWidth="1" strokeDasharray="3 3" opacity="0.6" />
+
+    {/* Royal Pagdi / Mukut (Crown) */}
+    <path
+      d="M48 24 Q60 10 72 24 Q68 18 60 12 Q52 18 48 24 Z"
+      fill="url(#ganesh-gold)"
+    />
+    <path
+      d="M44 32 Q60 16 76 32 L72 36 Q60 22 48 36 Z"
+      fill="url(#ganesh-gold)"
+    />
+    {/* Kalash on Crown */}
+    <circle cx="60" cy="11" r="3" fill="#FFE57F" />
+    <path d="M59 8 L61 8 L60 4 Z" fill="#FFE57F" />
+
+    {/* Auspicious Tilak & Chandan (Tripund with red bindi) */}
+    <path
+      d="M58 28 C58 24 62 24 62 28 C62 33 60 36 60 36 C60 36 58 33 58 28 Z"
+      fill="#D32F2F"
+    />
+    <circle cx="60" cy="38" r="2.2" fill="#D32F2F" />
+    <path d="M54 32 Q60 35 66 32" stroke="#FFD54F" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+    <path d="M55 35 Q60 37.5 65 35" stroke="#FFD54F" strokeWidth="1.2" strokeLinecap="round" fill="none" />
+
+    {/* Divine Eyes */}
+    <ellipse cx="51" cy="42" rx="3.5" ry="1.8" fill="#FFF9F0" transform="rotate(-10 51 42)" />
+    <circle cx="51.5" cy="42" r="1.2" fill="#3E2723" />
+    <ellipse cx="69" cy="42" rx="3.5" ry="1.8" fill="#FFF9F0" transform="rotate(10 69 42)" />
+    <circle cx="68.5" cy="42" r="1.2" fill="#3E2723" />
+
+    {/* Large Royal Ears (Soop jaise kaan) */}
+    {/* Left Ear */}
+    <path
+      d="M44 36 C30 36 22 48 24 64 C26 74 34 78 42 74 C40 68 40 52 44 42"
+      fill="none"
+      stroke="url(#ganesh-gold)"
+      strokeWidth="2.5"
+      strokeLinecap="round"
+    />
+    <path d="M30 52 Q35 62 40 64" stroke="url(#ganesh-gold)" strokeWidth="1.2" strokeLinecap="round" fill="none" opacity="0.7" />
+    {/* Right Ear */}
+    <path
+      d="M76 36 C90 36 98 48 96 64 C94 74 86 78 78 74 C80 68 80 52 76 42"
+      fill="none"
+      stroke="url(#ganesh-gold)"
+      strokeWidth="2.5"
+      strokeLinecap="round"
+    />
+    <path d="M90 52 Q85 62 80 64" stroke="url(#ganesh-gold)" strokeWidth="1.2" strokeLinecap="round" fill="none" opacity="0.7" />
+
+    {/* Graceful Curved Trunk (Vakratunda) */}
+    <path
+      d="M58 46 C58 60 52 72 54 82 C56 92 68 94 72 88 C75 84 73 78 67 80 C63 81 61 86 64 88"
+      fill="none"
+      stroke="url(#ganesh-gold)"
+      strokeWidth="3.8"
+      strokeLinecap="round"
+    />
+    {/* Modak in Trunk / Hand */}
+    <circle cx="69" cy="81" r="4.5" fill="#FFA000" />
+    <circle cx="69" cy="79" r="2" fill="#FFF176" />
+
+    {/* Single Tusk (Ekdanta) on Right, Broken on Left */}
+    <path d="M50 56 L46 62" stroke="#FFF9F0" strokeWidth="2.5" strokeLinecap="round" />
+    <path d="M70 56 L74 65 L72 65 Z" fill="#FFF9F0" />
+
+    {/* Abhay Mudra (Blessing Hand) with Swastika */}
+    <g transform="translate(80, 68) scale(0.7)">
+      <path d="M4 12 C4 4 14 0 20 6 C24 10 24 18 18 24 C12 28 4 20 4 12 Z" fill="url(#ganesh-gold)" opacity="0.85" />
+      {/* Mini Holy Swastika on Palm */}
+      <path d="M12 9 L12 17 M8 13 L16 13 M12 9 L15 9 M16 13 L16 16 M12 17 L9 17 M8 13 L8 10" stroke="#B08848" strokeWidth="1" strokeLinecap="round" />
+    </g>
+
+    {/* Sacred Peetha / Lotus Base */}
+    <path
+      d="M32 98 Q60 90 88 98 Q60 106 32 98 Z"
+      fill="url(#ganesh-gold)"
+      opacity="0.9"
+    />
+    {[42, 50, 60, 70, 78].map((x) => (
+      <path key={x} d={`M${x} 94 Q${x} 102 ${x + 2} 102`} stroke="#FFF9F0" strokeWidth="0.8" opacity="0.6" />
+    ))}
   </svg>
 );
 

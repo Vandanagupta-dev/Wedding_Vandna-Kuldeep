@@ -143,10 +143,15 @@ export const Events: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Titles */}
-                <h3 className="font-serif text-2xl font-bold text-royal-maroon dark:text-gold-light mb-1">
-                  {text(ev.name)}
-                </h3>
+                {/* Titles with Step/Serial Badge */}
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="w-6 h-6 rounded-full bg-gold-champagne/20 text-gold-dark dark:text-gold-light font-serif text-xs font-bold flex items-center justify-center border border-gold-champagne/40 shrink-0">
+                    {index + 1}
+                  </span>
+                  <h3 className="font-serif text-2xl font-bold text-royal-maroon dark:text-gold-light">
+                    {text(ev.name)}
+                  </h3>
+                </div>
                 <p className="font-serif text-xs uppercase tracking-wider text-gold-dark dark:text-gold-champagne font-semibold mb-3">
                   {text(ev.subtitle)}
                 </p>
@@ -161,8 +166,12 @@ export const Events: React.FC = () => {
                   <div className="flex items-start gap-2 text-royal-maroon-dark/80 dark:text-ivory/80 font-serif">
                     <MapPin className="w-4 h-4 text-gold-champagne shrink-0 mt-0.5" />
                     <div>
-                      <span className="font-bold text-royal-maroon dark:text-gold-light">{text(ev.venue)}</span>
-                      <p className="text-[11px] text-royal-maroon-dark/60 dark:text-ivory/60">{text(ev.address)}</p>
+                      <span className={`text-royal-maroon dark:text-gold-light ${ev.id === 'wedding' ? 'font-extrabold text-sm text-[#832844] dark:text-gold-champagne tracking-wide' : 'font-bold'}`}>
+                        {text(ev.venue)}
+                      </span>
+                      <p className={`text-[11px] text-royal-maroon-dark/60 dark:text-ivory/60 ${ev.id === 'wedding' ? 'font-semibold text-royal-maroon-dark/90 dark:text-ivory/90' : ''}`}>
+                        {text(ev.address)}
+                      </p>
                     </div>
                   </div>
 

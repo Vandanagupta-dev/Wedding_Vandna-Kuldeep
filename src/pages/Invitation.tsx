@@ -6,6 +6,7 @@ import { Download, FileText, Share2, Copy, Check, Heart, Mail, Sparkles, MapPin,
 import { weddingConfig } from '../config/weddingConfig';
 import { useLanguage } from '../context/LanguageContext';
 import { GaneshaMotif, MandalaDivider, FloralCorner, KalashMotif } from '../components/common/Motifs';
+import { AnimatedGanesha } from '../components/common/AnimatedGanesha';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export const Invitation: React.FC = () => {
@@ -134,7 +135,7 @@ export const Invitation: React.FC = () => {
               <FloralCorner position="bottom-right" className="absolute bottom-2 right-2 w-16 h-16 text-gold-champagne/70" />
 
               <div className="relative z-10 text-center flex flex-col items-center">
-                <GaneshaMotif className="w-16 h-16 text-gold-champagne mb-3 filter drop-shadow group-hover:scale-110 transition-transform" />
+                <AnimatedGanesha size={85} showMantra={false} className="mb-2" />
                 <span className="font-hindi text-gold-light text-sm font-semibold tracking-wider">
                   {text(weddingConfig.invitationWording.blessingHeader)}
                 </span>
