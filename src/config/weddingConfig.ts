@@ -2,16 +2,16 @@ import { EventDetail, StoryMilestone, GalleryPhoto } from '../types';
 
 export const weddingConfig = {
   general: {
-    monogram: "K & V",
+    monogram: "V & K",
     title: {
-      en: "The Wedding Celebration of Vandana (D/o Smt. Kaushalya Devi & Shri Muneeb Gupta)",
-      hi: "शुभ विवाह - वंदना (सुपुत्री: श्रीमती कौशल्या देवी एवं श्री मुनीब गुप्ता)",
+      en: "The Wedding Celebration of Vandana & Kuldeep",
+      hi: "वंदना एवं कुलदीप का शुभ विवाह महोत्सव",
     },
     subTitle: {
       en: "Invitation from the Bride's Family",
       hi: "वधू पक्ष (लड़की वालों) की ओर से स्नेह निमंत्रण",
     },
-    hashtag: "#KuldeepWedsVandana",
+    hashtag: "#VandanaWedsKuldeep",
     saveTheDateText: {
       en: "SAVE THE DATE",
       hi: "शुभ तिथि सुरक्षित करें",
@@ -223,8 +223,8 @@ export const weddingConfig = {
       hi: "फाजिलनगर, कुशीनगर, उत्तर प्रदेश",
     },
     city: {
-      en: "Fazilnagar, Kushinagar",
-      hi: "फाजिलनगर, कुशीनगर",
+      en: "Shiv Marriage Hall, Fazilnagar",
+      hi: "शिव मैरिज हॉल, फाजिलनगर",
     },
     address: {
       en: "Shiv Marriage Hall, Fazilnagar, Kushinagar, Uttar Pradesh",
