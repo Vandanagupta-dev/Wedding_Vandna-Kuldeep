@@ -113,14 +113,8 @@ export const Footer: React.FC = () => {
             </h3>
             <div className="flex items-center justify-center md:justify-start gap-2 text-xs text-ivory/80">
               <Phone className="w-4 h-4 text-gold-champagne shrink-0" />
-              <a href={`tel:${weddingConfig.general.contactNumber}`} className="hover:text-gold-light">
-                {weddingConfig.general.contactNumber}
-              </a>
-            </div>
-            <div className="flex items-center justify-center md:justify-start gap-2 text-xs text-ivory/80">
-              <Mail className="w-4 h-4 text-gold-champagne shrink-0" />
-              <a href={`mailto:${weddingConfig.general.contactEmail}`} className="hover:text-gold-light">
-                {weddingConfig.general.contactEmail}
+              <a href="tel:+917233032902" className="hover:text-gold-light font-medium tracking-wide">
+                +91 72330 32902
               </a>
             </div>
           </div>
