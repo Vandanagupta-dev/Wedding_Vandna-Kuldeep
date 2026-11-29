@@ -1,0 +1,284 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-maroon: #641C32;
+    --color-maroon-dark: #481222;
+    --color-gold: #D4AF75;
+    --color-ivory: #FFF9F0;
+    --color-blush: #EBD4D1;
+    --color-emerald: #244A3B;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FFF9F0;
+    color: #481222;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .dark body {
+    background-color: #1a060d;
+    color: #FFF9F0;
+  }
+
+  /* Custom Royal Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FFF9F0;
+  }
+  .dark ::-webkit-scrollbar-track {
+    background: #1a060d;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D4AF75;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #B08848;
+  }
+}
+
+@layer utilities {
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #B08848 0%, #D4AF75 50%, #F7E7C4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, #D4AF75 0%, #F7E7C4 50%, #B08848 100%);
+  }
+
+  .bg-maroon-gradient {
+    background: linear-gradient(135deg, #641C32 0%, #481222 100%);
+  }
+
+  .bg-emerald-gradient {
+    background: linear-gradient(135deg, #244A3B 0%, #163126 100%);
+  }
+
+  .border-gold-ornate {
+    border: 2px solid #D4AF75;
+    box-shadow: inset 0 0 0 2px #FFF9F0, 0 0 0 2px #D4AF75;
+  }
+
+  .dark .border-gold-ornate {
+    box-shadow: inset 0 0 0 2px #1a060d, 0 0 0 2px #D4AF75;
+  }
+
+  .glass-card {
+    background: rgba(255, 249, 240, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(212, 175, 117, 0.3);
+  }
+
+  .dark .glass-card {
+    background: rgba(30, 8, 15, 0.85);
+    border: 1px solid rgba(212, 175, 117, 0.25);
+  }
+
+  /* Royal Mandala and Floral Motif Pattern Overlays */
+  .pattern-mandala {
+    background-image: radial-gradient(#D4AF75 0.75px, transparent 0.75px), radial-gradient(#D4AF75 0.75px, #FFF9F0 0.75px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+    background-color: #FFF9F0;
+  }
+
+  .dark .pattern-mandala {
+    background-image: radial-gradient(rgba(212, 175, 117, 0.2) 0.75px, transparent 0.75px), radial-gradient(rgba(212, 175, 117, 0.2) 0.75px, #1a060d 0.75px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+    background-color: #1a060d;
+  }
+
+  .royal-shadow {
+    box-shadow: 0 16px 36px -10px rgba(100, 28, 50, 0.15), 0 0 1px 1px rgba(212, 175, 117, 0.2);
+  }
+
+  .dark .royal-shadow {
+    box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.6), 0 0 1px 1px rgba(212, 175, 117, 0.15);
+  }
+
+  /* Royal Animated Background Utilities */
+  .animate-spin-slow {
+    animation: spinSlow 50s linear infinite;
+  }
+
+  .animate-spin-reverse {
+    animation: spinReverse 40s linear infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulseGlow 6s ease-in-out infinite;
+  }
+
+  .animate-twinkle {
+    animation: twinkleSparkle 4s ease-in-out infinite;
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes twinkleSparkle {
+  0%, 100% {
+    opacity: 0.1;
+    transform: scale(0.7) rotate(0deg);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.2) rotate(180deg);
+  }
+}
+
+@keyframes petalFall1 {
+  0% {
+    transform: translate3d(0, -60px, 0) rotate(0deg) scale(0.85);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  88% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(120px, 108vh, 0) rotate(540deg) scale(1.05);
+    opacity: 0;
+  }
+}
+
+@keyframes petalFall2 {
+  0% {
+    transform: translate3d(0, -60px, 0) rotate(30deg) scale(0.9);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  50% {
+    transform: translate3d(-60px, 50vh, 0) rotate(220deg) scale(1);
+  }
+  88% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(-110px, 108vh, 0) rotate(480deg) scale(0.95);
+    opacity: 0;
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-16px) rotate(4deg);
+  }
+}
+
+@keyframes diyaFlicker {
+  0%, 100% {
+    opacity: 0.8;
+    transform: scale(1) translateY(0);
+    filter: drop-shadow(0 0 6px rgba(245, 180, 50, 0.7));
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18) translateY(-2px);
+    filter: drop-shadow(0 0 14px rgba(245, 180, 50, 0.95));
+  }
+}
+
+@keyframes beamSweep {
+  0% {
+    transform: rotate(-35deg) translateY(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.25;
+  }
+  100% {
+    transform: rotate(-35deg) translateY(120%);
+    opacity: 0;
+  }
+}
+
+.animate-diya-flicker {
+  animation: diyaFlicker 2.4s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 7s ease-in-out infinite;
+}
+
+.animate-beam-sweep {
+  animation: beamSweep 18s ease-in-out infinite;
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -50px, 0) rotate(0deg) scale(0.8);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  90% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(80px, 105vh, 0) rotate(420deg) scale(1);
+    opacity: 0;
+  }
+}
+
+/* Print Specific for Card Download */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
