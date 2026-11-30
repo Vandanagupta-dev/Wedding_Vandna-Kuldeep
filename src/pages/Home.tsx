@@ -20,18 +20,30 @@ export const Home: React.FC = () => {
   return (
     <div className="relative overflow-hidden">
       {/* ================= HERO SECTION ================= */}
-      <section className="relative min-h-[92vh] sm:min-h-[95vh] flex items-center justify-center text-center px-4 pt-24 sm:pt-28 pb-14 sm:pb-16 overflow-hidden bg-[#1a060d]">
-        {/* Background Image with Dark Royal Overlay - Perfectly Framed for Mobile & Desktop */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
+      <section className="relative min-h-[92vh] sm:min-h-[95vh] flex items-center justify-center text-center px-4 pt-24 sm:pt-28 pb-14 sm:pb-16 overflow-hidden bg-[#150409]">
+        {/* Background Image Container - 100% Responsive for Mobile & Desktop without any side crop */}
+        <div className="absolute inset-0 z-0 overflow-hidden flex items-center justify-center">
+          {/* Blurred backdrop ambient fill for portrait phones so edges blend seamlessly */}
           <img
             src={weddingConfig.couple.coupleHeroPhoto}
-            alt="Kuldeep and Vandana"
-            className="w-full h-full object-cover object-[center_28%] sm:object-[center_35%] md:object-center filter brightness-[0.88] contrast-[1.05]"
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover filter blur-2xl opacity-40 scale-125 pointer-events-none"
           />
-          {/* Multi-stage gradient overlay: lighter in center to clearly show faces, darker top & bottom for text legibility */}
-          <div className="absolute inset-0 bg-gradient-to-b from-royal-maroon-dark/80 via-royal-maroon-dark/45 sm:via-royal-maroon-dark/60 to-[#1a060d]/95" />
-          <div className="absolute inset-0 bg-radial-gradient from-transparent via-[#1a060d]/40 to-[#1a060d]/85 pointer-events-none" />
-          <div className="absolute inset-0 pattern-mandala opacity-10 pointer-events-none" />
+
+          {/* Main Couple Photo:
+              - On Mobile (<640px): object-contain with max dimensions so the entire 3:2 landscape photo is 100% visible (left to right, Kuldeep to Vandana) without ANY side cropping!
+              - On Desktop (sm+): object-cover smoothly spanning the viewport */}
+          <img
+            src={weddingConfig.couple.coupleHeroPhoto}
+            alt="Vandana and Kuldeep"
+            className="w-full h-full object-contain sm:object-cover sm:object-[center_35%] md:object-center filter brightness-[0.88] contrast-[1.05] z-0 transition-all duration-300"
+          />
+
+          {/* Gradient overlays: delicate in center so faces shine through, dark royal maroon vignette top & bottom */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#150409]/80 via-[#150409]/30 sm:via-royal-maroon-dark/50 to-[#150409]/95 z-[1]" />
+          <div className="absolute inset-0 bg-radial-gradient from-transparent via-[#150409]/30 to-[#150409]/80 pointer-events-none z-[1]" />
+          <div className="absolute inset-0 pattern-mandala opacity-10 pointer-events-none z-[1]" />
         </div>
 
         {/* Decorative Floating Floral Corners */}
@@ -341,17 +353,12 @@ export const Home: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {/* 1st Venue: Tilak & Sangeet Venue - Naurangia */}
+            {/* Tilak Venue - Naurangia */}
             <div className="p-6 rounded-3xl bg-white dark:bg-[#1e0711] border-2 border-gold-champagne/40 shadow-royal flex flex-col justify-between">
               <div>
-                <div className="flex items-center justify-between mb-3">
-                  <span className="px-3 py-1 rounded-full bg-gold-champagne/20 text-gold-dark dark:text-gold-light font-serif text-[11px] font-bold uppercase tracking-wider inline-block">
-                    🪔 1st: Tilak &amp; Sangeet
-                  </span>
-                  <span className="w-5 h-5 rounded-full bg-gold-champagne/20 text-gold-dark dark:text-gold-light text-xs font-bold flex items-center justify-center border border-gold-champagne/40">
-                    1
-                  </span>
-                </div>
+                <span className="px-3.5 py-1.5 rounded-full bg-gold-champagne/20 text-gold-dark dark:text-gold-light font-serif text-xs font-bold uppercase tracking-wider inline-block mb-3">
+                  🪔 Tilak Ceremony
+                </span>
                 <h3 className="font-serif text-xl font-bold text-royal-maroon dark:text-gold-light mb-1">
                   Naurangia
                 </h3>
@@ -360,7 +367,6 @@ export const Home: React.FC = () => {
                 </p>
                 <div className="space-y-1 text-xs text-royal-maroon-dark/70 dark:text-ivory/70 font-serif mb-4">
                   <p>🪔 <strong>Tilak:</strong> 4 Mar 2027 • 6:00 PM</p>
-                  <p>🎶 <strong>Sangeet:</strong> 8 Mar 2027 • 7:00 PM</p>
                 </div>
               </div>
 
@@ -384,26 +390,22 @@ export const Home: React.FC = () => {
               </div>
             </div>
 
-            {/* 2nd Venue: Haldi & Mehandi Venue - Shiv Marriage Hall */}
+            {/* Haldi, Mehandi & Sangeet Venue - Bardaha Bazar */}
             <div className="p-6 rounded-3xl bg-white dark:bg-[#1e0711] border-2 border-gold-champagne/40 shadow-royal flex flex-col justify-between">
               <div>
-                <div className="flex items-center justify-between mb-3">
-                  <span className="px-3 py-1 rounded-full bg-gold-champagne text-royal-maroon-dark font-serif text-[11px] font-bold uppercase tracking-wider inline-block">
-                    🌼 2nd: Haldi &amp; Mehandi
-                  </span>
-                  <span className="w-5 h-5 rounded-full bg-gold-champagne text-royal-maroon-dark text-xs font-bold flex items-center justify-center border border-gold-champagne/40">
-                    2
-                  </span>
-                </div>
+                <span className="px-3.5 py-1.5 rounded-full bg-gold-champagne text-royal-maroon-dark font-serif text-xs font-bold uppercase tracking-wider inline-block mb-3">
+                  🌼 Haldi, Mehandi &amp; Sangeet
+                </span>
                 <h3 className="font-serif text-xl font-bold text-royal-maroon dark:text-gold-light mb-1">
-                  Shiv Marriage Hall
+                  Bardaha Bazar
                 </h3>
                 <p className="text-xs text-gold-dark dark:text-gold-champagne font-semibold font-serif mb-2">
-                  Fazilnagar, Kushinagar
+                  Bardaha Bazar, Kushinagar
                 </p>
                 <div className="space-y-1 text-xs text-royal-maroon-dark/70 dark:text-ivory/70 font-serif mb-4">
                   <p>🌼 <strong>Haldi:</strong> 7 Mar 2027 • 10:00 AM</p>
                   <p>🌿 <strong>Mehandi:</strong> 8 Mar 2027 • 12:00 PM</p>
+                  <p>🎶 <strong>Sangeet:</strong> 8 Mar 2027 • 7:00 PM</p>
                 </div>
               </div>
 
@@ -427,17 +429,12 @@ export const Home: React.FC = () => {
               </div>
             </div>
 
-            {/* 3rd Venue: Wedding Venue - Shiv Marriage Hall, Fazilnagar */}
+            {/* Wedding Venue - Shiv Marriage Hall, Fazilnagar */}
             <div className="p-6 rounded-3xl bg-white dark:bg-[#1e0711] border-2 border-gold-champagne/60 shadow-royal flex flex-col justify-between ring-1 ring-gold-champagne/30">
               <div>
-                <div className="flex items-center justify-between mb-3">
-                  <span className="px-3 py-1 rounded-full bg-royal-maroon text-gold-light font-serif text-[11px] font-bold uppercase tracking-wider inline-block">
-                    💍 3rd: Wedding Venue
-                  </span>
-                  <span className="w-5 h-5 rounded-full bg-royal-maroon text-gold-light text-xs font-bold flex items-center justify-center border border-gold-champagne/60">
-                    3
-                  </span>
-                </div>
+                <span className="px-3.5 py-1.5 rounded-full bg-royal-maroon text-gold-light font-serif text-xs font-bold uppercase tracking-wider inline-block mb-3">
+                  💍 Wedding Venue
+                </span>
                 <h3 className="font-serif text-xl font-extrabold text-royal-maroon dark:text-gold-light mb-1">
                   Shiv Marriage Hall
                 </h3>

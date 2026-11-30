@@ -52,7 +52,7 @@ export const Location: React.FC = () => {
             }`}
           >
             <span>🪔</span>
-            <span>1st: {text(preWedding.tag)}</span>
+            <span>{text(preWedding.tag)}</span>
           </button>
 
           <button
@@ -64,7 +64,7 @@ export const Location: React.FC = () => {
             }`}
           >
             <span>🌼</span>
-            <span>2nd: {text(haldiMehandi.tag)}</span>
+            <span>{text(haldiMehandi.tag)}</span>
           </button>
 
           <button
@@ -76,13 +76,13 @@ export const Location: React.FC = () => {
             }`}
           >
             <span>💍</span>
-            <span>3rd: {text(wedding.tag)}</span>
+            <span>{text(wedding.tag)}</span>
           </button>
         </div>
 
         {/* Three Venue Cards in requested sequence: 1st Tilak & Sangeet, 2nd Haldi & Mehandi, 3rd Wedding */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
-          {/* 1st Venue: Tilak & Sangeet (Naurangia) */}
+          {/* Tilak & Sangeet (Naurangia) */}
           <div
             className={`rounded-3xl p-6 sm:p-7 border-2 transition-all flex flex-col justify-between ${
               activeVenueTab === 'preWedding'
@@ -93,7 +93,7 @@ export const Location: React.FC = () => {
             <div>
               <div className="flex items-center justify-between gap-2 mb-3">
                 <span className="px-3 py-0.5 rounded-full bg-gold-champagne/20 text-gold-dark dark:text-gold-light font-serif text-[10px] font-bold uppercase tracking-wider">
-                  🪔 1st: {text(preWedding.tag)}
+                  🪔 {text(preWedding.tag)}
                 </span>
                 <span className="font-serif text-[11px] text-gold-dark dark:text-gold-champagne font-bold">
                   4 &amp; 8 Mar 2027
@@ -143,7 +143,7 @@ export const Location: React.FC = () => {
             </div>
           </div>
 
-          {/* 2nd Venue: Haldi & Mehandi (Bardaha Bazar) */}
+          {/* Haldi & Mehandi (Bardaha Bazar) */}
           <div
             className={`rounded-3xl p-6 sm:p-7 border-2 transition-all flex flex-col justify-between ${
               activeVenueTab === 'haldiMehandi'
@@ -154,7 +154,7 @@ export const Location: React.FC = () => {
             <div>
               <div className="flex items-center justify-between gap-2 mb-3">
                 <span className="px-3 py-0.5 rounded-full bg-gold-champagne text-royal-maroon-dark font-serif text-[10px] font-bold uppercase tracking-wider">
-                  🌼 2nd: {text(haldiMehandi.tag)}
+                  🌼 {text(haldiMehandi.tag)}
                 </span>
                 <span className="font-serif text-[11px] text-gold-dark dark:text-gold-champagne font-bold">
                   7 - 8 Mar 2027
@@ -170,7 +170,7 @@ export const Location: React.FC = () => {
 
               <div className="p-3.5 rounded-2xl bg-ivory/60 dark:bg-[#18040a] border border-gold-champagne/20 mb-5 text-xs text-royal-maroon-dark/80 dark:text-ivory/80 space-y-1.5">
                 <p className="font-serif font-bold text-royal-maroon dark:text-gold-champagne text-[11px] uppercase tracking-wider">
-                  Ceremonies at Shiv Marriage Hall, Fazilnagar:
+                  Ceremonies at Bardaha Bazar:
                 </p>
                 {haldiMehandi.ceremonies.map((c, i) => (
                   <div key={i} className="flex items-center justify-between p-1.5 rounded-lg bg-white/60 dark:bg-[#250813] border border-gold-champagne/20">
@@ -204,7 +204,7 @@ export const Location: React.FC = () => {
             </div>
           </div>
 
-          {/* 3rd Venue: Wedding Venue (Shiv Marriage Hall, Fazilnagar) */}
+          {/* Wedding Venue (Shiv Marriage Hall, Fazilnagar) */}
           <div
             className={`rounded-3xl p-6 sm:p-7 border-2 transition-all flex flex-col justify-between ${
               activeVenueTab === 'wedding'
@@ -215,7 +215,7 @@ export const Location: React.FC = () => {
             <div>
               <div className="flex items-center justify-between gap-2 mb-3">
                 <span className="px-3 py-0.5 rounded-full bg-royal-maroon text-gold-light font-serif text-[10px] font-bold uppercase tracking-wider">
-                  💍 3rd: {text(wedding.tag)}
+                  💍 {text(wedding.tag)}
                 </span>
                 <span className="font-serif text-[11px] text-gold-dark dark:text-gold-champagne font-bold">
                   {text(wedding.date)}
